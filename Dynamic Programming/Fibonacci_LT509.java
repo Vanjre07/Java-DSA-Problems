@@ -1,6 +1,6 @@
 import java.util.*;
-public class Fibanocci_LT509 {
-    public static int FibanocciSeries(int n){
+public class Fibonacci_LT509 {
+    public static int FibonacciSeries(int n){
         int[]dp = new int[n + 1];
         Arrays.fill(dp,-1);
 
@@ -14,6 +14,6 @@ public class Fibanocci_LT509 {
         return dp[n] = rec(dp, n - 1) + rec(dp, n - 2);
     }
     public static void main(String[] args) {
-        System.out.println(FibanocciSeries(6));
+        System.out.println(FibonacciSeries(6));
     }
 }
